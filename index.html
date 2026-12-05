@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6f1">
+  <meta name="description" content="Explora cursos de capacitación y aprende a tu ritmo con Ruta Aprende.">
+  <title>Ruta Aprende | Aula virtual</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="#inicio" aria-label="Ruta Aprende, inicio">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span><strong>Ruta Aprende</strong><small>Aula virtual de capacitación</small></span>
+    </a>
+    <div class="side-label">Menú principal</div>
+    <nav class="main-nav" aria-label="Menú principal">
+      <button class="nav-button is-active" type="button" data-page="inicio"><span class="nav-icon">⌂</span>Inicio</button>
+      <button class="nav-button" type="button" data-page="catalogo"><span class="nav-icon">▤</span>Explorar cursos</button>
+      <button class="nav-button" type="button" data-page="mis-cursos"><span class="nav-icon">▣</span>Mis cursos</button>
+      <button class="nav-button" type="button" data-page="certificados"><span class="nav-icon">✧</span>Certificados</button>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="help-card"><strong>Aprende a tu ritmo</strong><p>Explora los cursos y retoma tu aprendizaje cuando quieras.</p></div>
+      <div class="profile-mini"><span class="profile-avatar">RA</span><span><strong>Participante</strong><small>Modo demostración</small></span></div>
+    </div>
+  </aside>
+
+  <div class="main-area">
+  <header class="topbar"><div class="top-note">Aula virtual　/　<strong id="breadcrumb">Inicio</strong></div><span class="top-tag">Aprende a tu ritmo <span aria-hidden="true">✦</span></span></header>
+  <main class="container" id="inicio">
+    <section class="intro" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">Tu espacio de aprendizaje</p>
+        <h1 id="page-title">Cursos para avanzar</h1>
+        <p class="intro-copy">Explora, elige un curso y continúa aprendiendo a tu ritmo.</p>
+      </div>
+      <div class="progress-summary"><strong id="progress-count">3 cursos</strong><span>en progreso</span></div>
+    </section>
+
+    <p class="demo-note"><span aria-hidden="true">ⓘ</span> El avance mostrado es una demostración y solo se guarda en esta sesión del navegador.</p>
+
+    <section aria-label="Buscar y filtrar cursos">
+      <div class="toolbar">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="course-search" type="search" placeholder="Buscar un curso…" autocomplete="off"><span class="sr-only">Buscar cursos</span></label>
+        <div class="filters" role="group" aria-label="Filtrar por categoría">
+          <button class="filter-button is-active" type="button" data-filter="Todos" aria-pressed="true">Todos</button>
+          <button class="filter-button" type="button" data-filter="Habilidades blandas" aria-pressed="false">Habilidades blandas</button>
+          <button class="filter-button" type="button" data-filter="Herramientas digitales" aria-pressed="false">Herramientas digitales</button>
+          <button class="filter-button" type="button" data-filter="Gestión" aria-pressed="false">Gestión</button>
+        </div>
+      </div>
+    </section>
+
+    <section aria-label="Catálogo de cursos">
+      <div class="course-grid" id="course-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="certificate-panel" id="certificate-panel" hidden>
+      <div class="certificate-icon">✧</div><div><h2>Tus certificados</h2><p>Cuando completes un curso, aquí aparecerá tu certificado. Esta versión es una demostración y aún no emite certificados.</p></div>
+    </section>
+
+    <section class="course-detail" id="course-detail" aria-live="polite" aria-label="Detalle del curso" hidden></section>
+    <footer>Un paso a la vez. Sigue aprendiendo.</footer>
+  </main>
+  </div>
+  </div>
+</body>
+</html>
